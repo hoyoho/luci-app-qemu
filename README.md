@@ -2,25 +2,6 @@
 
 QEMU Virtual Machine Manager for OpenWrt/LEDE
 
-## Sponsor
-
-If you find this project helpful, you can sponsor me:
-
-<div align="center">
-
-<table>
-<tr>
-<td><img src="docs/screenshots/wechat.png" width="150"></td>
-<td><img src="docs/screenshots/alipay.jpg" width="150"></td>
-</tr>
-<tr>
-<td align="center">WeChat</td>
-<td align="center">Alipay</td>
-</tr>
-</table>
-
-</div>
-
 ## Overview
 
 luci-app-qemu is a LuCI-based web interface for managing QEMU virtual machines on OpenWrt/LEDE systems. It provides a user-friendly interface to create, configure, start, stop, and monitor virtual machines directly from the web browser.
