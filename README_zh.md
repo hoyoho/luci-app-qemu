@@ -2,25 +2,6 @@
 
 OpenWrt/LEDE QEMU 虚拟机管理器
 
-## 赞助
-
-如果你觉得这个项目对你有帮助，可以赞助我：
-
-<div align="center">
-
-<table>
-<tr>
-<td><img src="docs/screenshots/wechat.png" width="150"></td>
-<td><img src="docs/screenshots/alipay.jpg" width="150"></td>
-</tr>
-<tr>
-<td align="center">微信</td>
-<td align="center">支付宝</td>
-</tr>
-</table>
-
-</div>
-
 ## 简介
 
 luci-app-qemu 是一个基于 LuCI 的 Web 界面，用于在 OpenWrt/LEDE 系统上管理 QEMU 虚拟机。它提供了友好的网页界面，可以直接通过浏览器创建、配置、启动、停止和监控虚拟机。
